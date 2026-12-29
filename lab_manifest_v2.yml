@@ -1,0 +1,11 @@
+project:
+  name: "CODE213 DevSecOps Security Lab"
+  version: "1.0"
+
+network:
+  subnet: "10.213.77.0/24"
+
+security:
+  isolated_environment: true
+  vulnerable_services_public: false
+  attacker_ssh_localhost_only: true
